@@ -13,7 +13,7 @@ services:
             - helloworld-prod-php-php
     helloworld-prod-php-php:
         # https://hub.docker.com/_/php
-        image: php:8.3.10-fpm
+        image: php:8.3.36-fpm
         working_dir: /var/www/html
         volumes:
             - ./app:/var/www/html
