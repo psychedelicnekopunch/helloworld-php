@@ -3,7 +3,7 @@
 
 * AmazonLinux2023
 * Nginx 1.24.0
-* PHP 8.3.10
+* PHP 8.3.37
 
 
 ## ローカル

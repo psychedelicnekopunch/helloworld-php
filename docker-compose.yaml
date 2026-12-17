@@ -1,6 +1,6 @@
 
 services:
-    helloworld-prod-php-app:
+    helloworld-php-app:
         image: nginx:1.27.2
         working_dir: /var/www/html
         volumes:
@@ -10,10 +10,10 @@ services:
             - 8080:80
         tty: true
         depends_on:
-            - helloworld-prod-php-php
-    helloworld-prod-php-php:
+            - helloworld-php-php
+    helloworld-php-php:
         # https://hub.docker.com/_/php
-        image: php:8.3.36-fpm
+        image: php:8.3.37-fpm
         working_dir: /var/www/html
         volumes:
             - ./app:/var/www/html
